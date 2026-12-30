@@ -1,9 +1,7 @@
 class Solution:
     def getConcatenation(self, nums: list[int]) -> list[int]:
         ans = []
-        n = len(nums)
-        for i in range(n):
-            ans.append(nums[i])
-        for i in range(n):
-            ans.append(nums[i])
+        for  i in range(2):
+            for n in nums:
+                ans.append(n)
         return ans
